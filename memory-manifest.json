@@ -2,16 +2,16 @@
   "collector_overlay_version": "4.19.0",
   "core_runtime_version": "4.15.3",
   "coverage_boundary": "Only detailed rows exported into the core collector's report lanes are snapshotted; internal-only aggregate counts are not full row exports.",
-  "forecast_partitions": 49,
-  "historical_forecasts": 241280,
-  "historical_outcomes": 1167055,
-  "idempotency_key": "53053589671",
+  "forecast_partitions": 50,
+  "historical_forecasts": 243378,
+  "historical_outcomes": 1179278,
+  "idempotency_key": "53095298927",
   "last_fast_refresh": {
     "new_forecast_snapshots": 2098,
-    "new_outcomes": 9136,
+    "new_outcomes": 12223,
     "pipeline_version": "4.18.1",
-    "recorded_utc": "2026-12-31T23:11:53Z",
-    "run_id": "53053589671"
+    "recorded_utc": "2027-01-01T05:35:38Z",
+    "run_id": "53095298927"
   },
   "last_full_scan": {
     "forecast_count": 233,
@@ -25,8 +25,8 @@
   "latest_writer": "FAST_REFRESH",
   "memory_manifest_version": "4.20.0",
   "new_forecast_snapshots": 2098,
-  "new_outcomes": 9136,
-  "outcome_partitions": 49,
+  "new_outcomes": 12223,
+  "outcome_partitions": 50,
   "pipeline_version": "4.20.0",
   "schema": "crypto-prebreakout.memory-manifest.v1"
 }
